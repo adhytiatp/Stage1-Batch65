@@ -27,6 +27,8 @@ async function loadNavbar() {
       .getElementById("nav-project")
       .classList.add("text-danger", "active");
   } else if (path.includes("form.html")) {
+  } else if (path.includes("add-project.html")) {
+  } else if (path.includes("edit-project.html")) {
   } else {
     document.getElementById("nav-home").classList.add("text-danger", "active");
   }
