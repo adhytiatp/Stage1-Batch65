@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Project</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+  </head>
+
+  <body>
+    {{> navbar}}
+
+    <div class="container" style="margin-top: 120px; max-width: 700px">
+      <div class="card border-0 shadow-sm p-4">
+        <h2 class="text-center fw-bold mb-4">EDIT MY PROJECT</h2>
+
+        <form onsubmit="updateProject(event)">
+          <div class="mb-3">
+            <label class="form-label fw-bold">Project Name</label>
+            <input type="text" class="form-control" id="projectName" required />
+          </div>
+
+          <div class="row mb-3">
+            <div class="col-6">
+              <label class="form-label gw-boldw">Start Date</label>
+              <input type="date" class="form-control" id="startDate" required />
+            </div>
+            <div class="col-6">
+              <label class="form-label fw-bold">End Date</label>
+              <input type="date" class="form-control" id="endDate" required />
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-bold">Description</label>
+            <textarea
+              class="form-control"
+              id="description"
+              rows="3"
+              required
+            ></textarea>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-bold">Technologies</label>
+            <div class="row">
+              <div class="col-6">
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value="nodeJs"
+                    id="nodeJs"
+                  />
+                  <label class="form-check-label">Node JS</label>
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value="nextJs"
+                    id="nextJs"
+                  />
+                  <label class="form-check-label">Next JS</label>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value="reactJs"
+                    id="reactJs"
+                  />
+                  <label class="form-check-label">React JS</label>
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value="typeScript"
+                    id="typeScript"
+                  />
+                  <label class="form-check-label">TypeScript</label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mb-4">
+            <label class="form-label fw-bold">Upload Image</label>
+            <input
+              type="file"
+              id="uploadImage"
+              class="form-control"
+              accept="image/*"
+            />
+          </div>
+
+          <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+            <a
+              href="/my-project"
+              class="btn btn-outline-secondary px-4 me-2"
+              >Cancel</a
+            >
+            <button type="submit" class="btn btn-dark px-5">
+              Update Project
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </body>
+</html>
